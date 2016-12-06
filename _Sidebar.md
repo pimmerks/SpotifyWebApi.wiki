@@ -1,5 +1,6 @@
-Wiki pages  
-* [[Home|Home]]
+* [[Home|Home]]  
+
+Documentation  
 * [[Api|Api]]
 * [[Models|Models]]
 
