@@ -1,7 +1,7 @@
 * [[Home|Home]]
+* [[Api|Api]]
 * [[Models|Models]]
-* Api Functions   
 
 ___
 
-* Examples
+* [[Examples|Examples]]
