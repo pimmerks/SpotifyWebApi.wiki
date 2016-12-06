@@ -6,6 +6,7 @@ ___
 Documentation  
 
 * [[Api|Api]]
+* [[Authentication|Auth]]
 * [[Models|Models]]
 
 ___
