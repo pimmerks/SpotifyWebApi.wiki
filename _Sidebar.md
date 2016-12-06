@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* Models
+* [[Models|Models]]
 * Api Functions   
 
 ___
