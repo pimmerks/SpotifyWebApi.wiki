@@ -1,1 +1,1 @@
-[Documentation](https://pimmerks.github.io/SpotifyWebApi/html/R_Project_Documentation.htm)
+Wiki
